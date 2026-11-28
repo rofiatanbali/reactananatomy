@@ -1,0 +1,14 @@
+{
+  "name": "react-page-anatomy",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A tiny, zero-install React project that explains every part of a modern web page.",
+  "type": "module",
+  "scripts": {
+    "dev": "node server.mjs --open",
+    "start": "node server.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
